@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.nullable.customtooltips.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "HoveredTooltipPositionerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

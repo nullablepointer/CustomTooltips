@@ -1,0 +1,12 @@
+{
+  "customtooltips.main": "Main",
+  "customtooltips.mode": "Mode",
+  "customtooltips.paddingX": "Padding X",
+  "customtooltips.paddingY": "Padding Y",
+  "customtooltips.settings": "CustomTooltips Settings",
+  "customtooltips.modes.disabled": "Disabled",
+  "customtooltips.modes.topleft": "Top Left",
+  "customtooltips.modes.topright": "Top Right",
+  "customtooltips.modes.bottomleft": "Bottom Left",
+  "customtooltips.modes.bottomright": "Bottom Right"
+}
